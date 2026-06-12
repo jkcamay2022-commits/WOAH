@@ -42,7 +42,7 @@
             </p>
 
             <p class="signature">
-                — From PINAKA KA CUTEEE SA KALIBOTAN❤️
+                — From PINAKA KA CUTEEE SA KALIBOTAN ❤️
             </p>
         </div>
     </div>
@@ -54,9 +54,17 @@
         button.addEventListener("click", () => {
             letter.classList.toggle("show");
 
-            if(letter.classList.contains("show")){
+            if (letter.classList.contains("show")) {
                 button.innerHTML = "Close Letter 💌";
-            }else{
+
+                setTimeout(() => {
+                    letter.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start"
+                    });
+                }, 300);
+
+            } else {
                 button.innerHTML = "Open My Letter ❤️";
             }
         });
