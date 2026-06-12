@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <div class="container">
+        <h1>✨ A Little Something For You ✨</h1>
+        <p class="subtitle">
+            Some things are better felt than explained.
+        </p>
+
+        <button id="openLetter">Open My Letter ❤️</button>
+
+        <div class="letter" id="letter">
+            <h2>My Dearest,</h2>
+
+            <p>
+                Out of all the people I could have met,
+                somehow life decided to let our paths cross.
+            </p>
+
+            <p>
+                And whether you realize it or not,
+                you've become one of the most beautiful parts of my days.
+            </p>
+
+            <p>
+                You make ordinary moments feel special,
+                and even the simplest conversations stay in my mind longer than they should.
+            </p>
+
+            <p>
+                If there is one thing I hope you never forget,
+                it's that you are appreciated more than you know.
+            </p>
+
+            <p class="signature">
+                — Someone who smiles because of you ❤️
+            </p>
+        </div>
+    </div>
+
+    <script>
+        const button = document.getElementById("openLetter");
+        const letter = document.getElementById("letter");
+
+        button.addEventListener("click", () => {
+            letter.classList.toggle("show");
+
+            if(letter.classList.contains("show")){
+                button.innerHTML = "Close Letter 💌";
+            }else{
+                button.innerHTML = "Open My Letter ❤️";
+            }
+        });
+    </script>
+
+</body>
+</html>
